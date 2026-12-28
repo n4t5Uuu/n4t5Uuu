@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"Admiration is the furthest thing from understanding."*
+> *"Scatter, Senbonzakura."*
 >
-> **— Sosuke Aizen**
+> **— Byakuya Kuchiki**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
