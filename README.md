@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"Scatter, Senbonzakura."*
+> *"Dance, Sode no Shirayuki."*
 >
-> **— Byakuya Kuchiki**
+> **— Rukia Kuchiki**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
