@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"Dance, Sode no Shirayuki."*
+> *"Shatter, Kyoka Suigetsu."*
 >
-> **— Rukia Kuchiki**
+> **— Sosuke Aizen**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
