@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"We fear that which we cannot see."*
+> *"Reign over the frosted heavens, Hyorinmaru."*
 >
-> **— Volume 1 poem**
+> **— Toshiro Hitsugaya**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
