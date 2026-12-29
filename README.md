@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"Shatter, Kyoka Suigetsu."*
+> *"We fear that which we cannot see."*
 >
-> **— Sosuke Aizen**
+> **— Volume 1 poem**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
