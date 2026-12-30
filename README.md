@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"Shatter, Kyoka Suigetsu."*
+> *"I'm not fighting because I want to win. I'm fighting because I have to win."*
 >
-> **— Sosuke Aizen**
+> **— Ichigo Kurosaki**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
