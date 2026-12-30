@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"Big brothers are born first to protect the little ones who come after them."*
+> *"Shatter, Kyoka Suigetsu."*
 >
-> **— Ichigo Kurosaki**
+> **— Sosuke Aizen**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
