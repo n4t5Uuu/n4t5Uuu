@@ -23,7 +23,7 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"I'm not fighting because I want to win. I'm fighting because I have to win."*
+> *"Big brothers are born first to protect the little ones who come after them."*
 >
 > **— Ichigo Kurosaki**
 <!-- QUOTE:END -->
