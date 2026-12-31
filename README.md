@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"Big brothers are born first to protect the little ones who come after them."*
+> *"We fear that which we cannot see."*
 >
-> **— Ichigo Kurosaki**
+> **— Volume 1 poem**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
