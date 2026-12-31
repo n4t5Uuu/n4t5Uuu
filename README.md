@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"We fear that which we cannot see."*
+> *"From now on, I will be standing in heaven."*
 >
-> **— Volume 1 poem**
+> **— Sosuke Aizen**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
