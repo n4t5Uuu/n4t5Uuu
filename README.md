@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"Dance, Sode no Shirayuki."*
+> *"From now on, I will be standing in heaven."*
 >
-> **— Rukia Kuchiki**
+> **— Sosuke Aizen**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
