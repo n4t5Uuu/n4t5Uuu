@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"Big brothers are born first to protect the little ones who come after them."*
+> *"Reign over the frosted heavens, Hyorinmaru."*
 >
-> **— Ichigo Kurosaki**
+> **— Toshiro Hitsugaya**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
