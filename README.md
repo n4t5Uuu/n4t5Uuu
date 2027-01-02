@@ -23,9 +23,9 @@ I like coding
 
 ### Random Bleach Quote
 <!-- QUOTE:START -->
-> *"From now on, I will be standing in heaven."*
+> *"Big brothers are born first to protect the little ones who come after them."*
 >
-> **— Sosuke Aizen**
+> **— Ichigo Kurosaki**
 <!-- QUOTE:END -->
 
 ### Top Contributed Repo
